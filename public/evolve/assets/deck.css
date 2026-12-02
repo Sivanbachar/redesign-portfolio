@@ -429,7 +429,8 @@ tr:last-child td { border-bottom: none; }
 
 /* Method strip */
 .method { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: var(--rule); border-radius: 14px; overflow: hidden; margin-bottom: 28px; }
-.mstep { background: var(--surf); padding: 18px 22px; display: grid; grid-template-columns: 28px 1fr; gap: 0 12px; align-items: start; }
+.mstep { background: var(--surf); padding: 18px 22px; display: grid; grid-template-columns: 28px 1fr; gap: 0 12px; align-items: start; transition: background .2s; }
+.mstep:hover { background: var(--warm); }
 .mn { font: 600 12px var(--mono); color: var(--accent); background: var(--accent-bg); border-radius: 50%; width: 26px; height: 26px; display: grid; place-items: center; }
 .mstep p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--ink-3); }
 .mstep b { color: var(--ink-2); font-weight: 600; }
@@ -518,8 +519,9 @@ table.glance th.me { padding-left: 28px; }
 
 /* Booking area cards */
 .bcards { display: grid; grid-template-columns: repeat(4,1fr); grid-template-rows: auto repeat(5, auto); gap: 14px; margin-top: 4px; }
-.bc { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; background: var(--surf); border: 1px solid var(--rule); border-radius: 14px; padding: 18px 18px 16px; }
-.bc.me { background: var(--accent-bg); border-color: #C9D6F7; }
+.bc { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; background: var(--surf); border: 1px solid var(--rule); border-radius: 14px; padding: 18px 18px 16px; transition: transform .28s var(--ease), box-shadow .28s var(--ease); }
+.bc:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,.08); }
+.bc.me { background: var(--accent-bg); border-color: #C9D6F7; border-top: 2.5px solid var(--accent); }
 .bc-site { font: 600 11px var(--mono); letter-spacing: .13em; text-transform: uppercase; color: var(--ink-2); padding-bottom: 12px; border-bottom: 1.5px solid var(--ink); margin-bottom: 4px; }
 .bc.me .bc-site { color: var(--accent); border-color: var(--accent); }
 .bc-r { padding: 10px 0; border-bottom: 1px solid var(--rule-s); }
@@ -533,7 +535,7 @@ table.glance th.me { padding-left: 28px; }
 .bc.me .bc-btn { background: var(--accent); }
 
 /* Reveal animation, same system as cards, funnel and table rows */
-.au-grid > * , .method .mstep { opacity: 0; transform: translateY(16px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
+.au-grid > *, .method .mstep { opacity: 0; transform: translateY(18px) scale(.99); transition: opacity .65s var(--ease), transform .65s var(--ease); }
 .slide.seen .au-grid > *, .slide.seen .method .mstep { opacity: 1; transform: none; }
 .slide.seen .method .mstep:nth-child(1) { transition-delay: .05s; }
 .slide.seen .method .mstep:nth-child(2) { transition-delay: .18s; }
@@ -541,13 +543,39 @@ table.glance th.me { padding-left: 28px; }
 .slide.seen .method.rise, .slide.seen .audit.rise, .slide.seen .bcards.rise { opacity: 1; transform: none; transition: none; }
 .slide.seen .au-grid > .wf { transition-delay: .25s; }
 .slide.seen .au-grid > .au-notes { transition-delay: .4s; }
-.wf .pin { transform: scale(0); transition: transform .5s var(--ease); }
-.slide.seen .wf .pin { transform: scale(1); }
-.slide.seen .wf-blk:nth-child(1) .pin, .slide.seen .wf-panel .wf-blk:nth-child(1) .pin { transition-delay: .7s; }
-.slide.seen .wf-blk:nth-child(2) .pin { transition-delay: .85s; }
-.slide.seen .wf-blk:nth-child(3) .pin { transition-delay: 1s; }
-.slide.seen .wf-blk:nth-child(4) .pin { transition-delay: 1.15s; }
-.slide.seen .wf-btns .pin { transition-delay: 1.3s; }
+@keyframes pinPop {
+  0%   { transform: scale(0); }
+  65%  { transform: scale(1.25); }
+  85%  { transform: scale(.92); }
+  100% { transform: scale(1); }
+}
+.wf .pin { transform: scale(0); }
+.slide.seen .wf .pin { animation: pinPop .55s var(--ease) both; }
+.slide.seen .wf-blk:nth-child(1) .pin,
+.slide.seen .wf-panel .wf-blk:nth-child(1) .pin { animation-delay: .7s; }
+.slide.seen .wf-blk:nth-child(2) .pin { animation-delay: .88s; }
+.slide.seen .wf-blk:nth-child(3) .pin { animation-delay: 1.06s; }
+.slide.seen .wf-blk:nth-child(4) .pin { animation-delay: 1.24s; }
+.slide.seen .wf-btns .pin           { animation-delay: 1.42s; }
+.slide.seen .wf-search .pin         { animation-delay: 1.6s; }
+/* Au-notes list items stagger after the column fades in */
+.au-notes li {
+  opacity: 0; transform: translateX(-10px);
+  transition: opacity .38s var(--ease), transform .38s var(--ease);
+}
+.slide.seen .au-notes li { opacity: 1; transform: none; }
+.slide.seen .au-notes li:nth-child(1)  { transition-delay: .52s; }
+.slide.seen .au-notes li:nth-child(2)  { transition-delay: .62s; }
+.slide.seen .au-notes li:nth-child(3)  { transition-delay: .72s; }
+.slide.seen .au-notes li:nth-child(4)  { transition-delay: .82s; }
+.slide.seen .au-notes li:nth-child(5)  { transition-delay: .92s; }
+.slide.seen .au-notes li:nth-child(6)  { transition-delay: 1.02s; }
+.slide.seen .au-notes li:nth-child(7)  { transition-delay: 1.12s; }
+.slide.seen .au-notes li:nth-child(8)  { transition-delay: 1.22s; }
+.slide.seen .au-notes li:nth-child(9)  { transition-delay: 1.32s; }
+.slide.seen .au-notes li:nth-child(10) { transition-delay: 1.42s; }
+
+/* Booking comparison cards */
 .bcards .bc { opacity: 0; transform: translateY(16px) scale(.97); transition: opacity .6s var(--ease), transform .6s var(--ease); }
 .slide.seen .bcards .bc { opacity: 1; transform: none; }
 .slide.seen .bcards .bc:nth-child(1) { transition-delay: .05s; }
@@ -577,8 +605,8 @@ table.glance th.me { padding-left: 28px; }
   .rise, .cards .card, .kpi .card, .funnel .frow,
   .decisions .dec, .flow .shot, table tr,
   .timeline .titem, .toc li { opacity: 1; transform: none; transition: none; }
-  .au-grid > *, .method .mstep, .bcards .bc { opacity: 1; transform: none; transition: none; }
-  .wf .pin { transform: scale(1); transition: none; }
+  .au-grid > *, .method .mstep, .bcards .bc, .au-notes li { opacity: 1; transform: none; transition: none; }
+  .wf .pin { transform: scale(1); animation: none; }
   .frow .bar i { transition: none; }
 }
 
@@ -629,7 +657,10 @@ table.glance th.me { padding-left: 28px; }
 .wf-btns .pin { position: static; box-shadow: none; margin: 0; }
 
 @media (max-width: 900px) {
-  #hypotheses .cards.seven,
+  #hypotheses .cards.seven { grid-template-columns: 1fr 1fr; }
   #hypotheses .cards.seven .card:nth-child(-n+4),
-  #hypotheses .cards.seven .card:nth-child(n+5) { grid-template-columns: 1fr; grid-column: auto; }
+  #hypotheses .cards.seven .card:nth-child(n+5) { grid-column: auto; }
+}
+@media (max-width: 540px) {
+  #hypotheses .cards.seven { grid-template-columns: 1fr; }
 }
