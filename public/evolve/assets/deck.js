@@ -10,7 +10,7 @@ slides.forEach(s=>{
 });
 const dl=[...dots.children];
 
-// Staggered funnel bars — each bar animates 180ms after the last
+// Staggered funnel bars, each bar animates 180ms after the last
 function animateBars(slide){
   slide.querySelectorAll('.frow .bar i').forEach((bar,i)=>{
     setTimeout(()=>{ bar.style.width=bar.dataset.w+'%'; }, 120+i*200);
@@ -30,6 +30,9 @@ function cur(){
 const io=new IntersectionObserver(es=>{
   es.forEach(e=>{
     if(!e.isIntersecting) return;
+    // Tall slides (phones) can never reach 28% of their own height, so also accept a quarter of the viewport
+    const vh=(e.rootBounds&&e.rootBounds.height)||window.innerHeight;
+    if(e.intersectionRatio<.28 && e.intersectionRect.height<vh*.25) return;
     const s=e.target;
     s.classList.add('seen');
     animateBars(s);
@@ -37,7 +40,7 @@ const io=new IntersectionObserver(es=>{
     dl.forEach((d,j)=>d.classList.toggle('on',j===k));
     document.getElementById('progress').style.width=((k+1)/slides.length*100)+'%';
   });
-},{threshold:.28,rootMargin:'0px 0px -10% 0px'});
+},{threshold:[0,.05,.1,.15,.2,.28],rootMargin:'0px 0px -10% 0px'});
 
 slides.forEach(s=>io.observe(s));
 

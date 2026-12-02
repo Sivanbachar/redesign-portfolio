@@ -24,7 +24,7 @@
 <p class="lead rise">A take home exercise on the Evolve direct booking flow. I focused on drop off point B, the property detail page, and redesigned the moments before, during and after the booking decision.</p>
 <div class="meta-row rise">
   <div><span class="mk">Time box</span><span class="mv">2 to 3 hours</span></div>
-  <div><span class="mk">Focus</span><span class="mv">Drop-off point B</span></div>
+  <div><span class="mk">Focus</span><span class="mv">Drop off point B</span></div>
   <div><span class="mk">Output</span><span class="mv">Prototype · Walkthrough · Source</span></div>
 </div>
 <div class="rise"><a class="btn" href="prototype/">Open the prototype ›</a> <a class="btn ghost" href="#overview">Read the thinking ↓</a></div>
@@ -39,7 +39,7 @@
     <div class="timeline">
       <div class="titem">
         <span class="tnum">20</span>
-        <div><span class="tlabel">min</span><p>Read the brief, mapped all three drop-off points, did the funnel math, chose B.</p></div>
+        <div><span class="tlabel">min</span><p>Read the brief, mapped all three drop off points, did the funnel math, chose B.</p></div>
       </div>
       <div class="titem">
         <span class="tnum">30</span>
@@ -153,14 +153,166 @@
 </div>
 </div></section>
 
+<!-- ── 07b Audit: annotated current page ── -->
+<section class="slide" id="audit"><div class="inner">
+<h2 class="rise">How I audited the current page</h2><div class="divider rise"></div>
+<p class="sub rise">A 30 minute walk through evolve.com as a guest, on desktop and mobile, then the same walk on Airbnb, Vrbo and Vacasa. I looked at what a guest sees and believes at the moment they decide. These are observations from one home page, not a full audit.</p>
+<div class="method rise">
+  <div class="mstep"><span class="mn">1</span><p><b>Walk it as a guest.</b> Search, results and one public home page, on desktop and mobile. Dec 1, 2026.</p></div>
+  <div class="mstep"><span class="mn">2</span><p><b>Run the same six checks everywhere.</b> Price display, best price claim, risk at the button, availability, social proof, group decisions.</p></div>
+  <div class="mstep"><span class="mn">3</span><p><b>Mark what works and what doesn't.</b> Then tie each gap back to a hypothesis from the slide before.</p></div>
+</div>
+<figure class="audit rise">
+  <div class="au-grid">
+    <div class="wf" aria-hidden="true">
+      <div class="wf-bar"><span>Evolve home page today</span><span class="wf-tag">Redrawn from my notes, not a screenshot</span></div>
+      <div class="wf-body">
+        <div class="wf-main">
+          <div class="wf-photos"><i></i><i></i><i></i></div>
+          <div class="wf-blk wf-title">
+            <span class="wf-chip">HOUSE</span>
+            <span class="ln w70"></span><span class="ln w45"></span>
+            <div class="wf-btns"><span>Save</span><span>Share</span><b class="pin gap">8</b></div>
+          </div>
+          <div class="wf-blk">
+            <span class="wf-h">Cancellation and refund policy</span>
+            <div class="wf-tl"><span><i></i>100% refund</span><span><i></i>50% refund</span><span><i></i>No refund</span></div>
+            <b class="pin ok">3</b>
+          </div>
+          <div class="wf-blk">
+            <span class="wf-h">Reviews</span>
+            <div class="wf-rev"><span>4 reviews</span><em>Originally posted on Vrbo</em></div>
+            <b class="pin gap">7</b><b class="pin ok p2">4</b>
+          </div>
+          <div class="wf-blk wf-diff">
+            <span class="wf-h">The Evolve difference</span>
+            <span class="ln w90"></span><span class="ln w60"></span>
+            <b class="pin gap">5</b>
+          </div>
+        </div>
+        <div class="wf-panel">
+          <div class="wf-blk wf-total">
+            <span class="wf-big">Total</span><span class="wf-small">includes taxes and fees</span>
+            <b class="pin ok">1</b>
+          </div>
+          <div class="wf-blk wf-field"><span>Dates</span><b class="pin gap">6</b></div>
+          <div class="wf-field plain"><span>Guests</span></div>
+          <div class="wf-lines"><span>Rates</span><span>Cleaning fee</span><span>Guest service fee</span><span>Damage protection</span><span>Taxes</span></div>
+          <div class="wf-cta">Book Now</div>
+          <div class="wf-blk wf-risk">
+            <span>You won't be charged yet.</span><span>Due today, due later</span><span>Free cancellation until a date</span>
+            <b class="pin ok">2</b>
+          </div>
+        </div>
+      </div>
+    </div>
+    <ol class="au-notes">
+      <li class="ok"><b class="pin ok">1</b><div><span class="tag">Works</span><p>The total includes taxes and fees, with a line item breakdown in the booking panel.</p></div></li>
+      <li class="ok"><b class="pin ok">2</b><div><span class="tag">Works</span><p>"You won't be charged yet," a split payment option and a free cancellation date under Book Now.</p></div></li>
+      <li class="ok"><b class="pin ok">3</b><div><span class="tag">Works</span><p>A clear cancellation timeline with exact refund dates.</p></div></li>
+      <li class="ok"><b class="pin ok">4</b><div><span class="tag">Works</span><p>Partner reviews are imported and labeled by source.</p></div></li>
+      <li class="gap"><b class="pin gap">5</b><div><span class="tag">Gap</span><p>The best rate claim sits in a general block lower on the page, not next to the price. <em>Price doubt</em></p></div></li>
+      <li class="gap"><b class="pin gap">6</b><div><span class="tag">Gap</span><p>No visible calendar. Dates are a form field, not something you can browse. <em>Availability doubt</em></p></div></li>
+      <li class="gap"><b class="pin gap">7</b><div><span class="tag">Gap</span><p>The home I viewed had 4 reviews, all originally posted on Vrbo. <em>Thin proof</em></p></div></li>
+      <li class="gap"><b class="pin gap">8</b><div><span class="tag">Gap</span><p>Save and Share are single person tools. Nothing helps a group decide or gives a hesitant guest a reason to return. <em>The group isn't here, Not ready yet</em></p></div></li>
+    </ol>
+  </div>
+  <figcaption class="foot">Numbered pins match the notes. Blue pins are what already works. Orange pins are gaps. The layout is a simplified redraw of one public home page, not a screenshot, and it carries no logos or photos.</figcaption>
+</figure>
+</div></section>
+
+<!-- ── 08a Competitors at a glance ── -->
+<section class="slide" id="glance"><div class="inner">
+<h2 class="rise">Competitors at a glance</h2><div class="divider rise"></div>
+<p class="sub rise">The same six checks on every site, with Evolve today for comparison. The marks are my read of what I saw on Dec 1, 2026, using the quotes on the next slides. They are not a scored benchmark.</p>
+<div class="tablewrap rise"><table class="glance">
+<thead><tr><th>Check</th><th>Airbnb</th><th>Vrbo</th><th>Vacasa (direct)</th><th class="me">Evolve today</th></tr></thead>
+<tbody>
+<tr><td class="n">Price display</td>
+ <td data-l="Airbnb"><i class="dt f"></i><span class="vh">Does it well: </span>All fees shown up front</td>
+ <td data-l="Vrbo"><i class="dt p"></i><span class="vh">Partly: </span>Fees up front, taxes at checkout</td>
+ <td data-l="Vacasa"><i class="dt p"></i><span class="vh">Partly: </span>Average nightly rate until dates are picked</td>
+ <td class="me" data-l="Evolve today"><i class="dt f"></i><span class="vh">Does it well: </span>Total with taxes and fees</td></tr>
+<tr><td class="n">Best price claim</td>
+ <td data-l="Airbnb"><i class="dt n"></i><span class="vh">Not offered: </span>None, it's the marketplace</td>
+ <td data-l="Vrbo"><i class="dt n"></i><span class="vh">Not offered: </span>None, it's the marketplace</td>
+ <td data-l="Vacasa"><i class="dt f"></i><span class="vh">Does it well: </span>Lowest rates claim by the booking panel</td>
+ <td class="me" data-l="Evolve today"><i class="dt p"></i><span class="vh">Partly: </span>In a general block, away from the price</td></tr>
+<tr><td class="n">Risk at the button</td>
+ <td data-l="Airbnb"><i class="dt f"></i><span class="vh">Does it well: </span>$0 today, free cancellation date</td>
+ <td data-l="Vrbo"><i class="dt p"></i><span class="vh">Partly: </span>Booking protection and support</td>
+ <td data-l="Vacasa"><i class="dt f"></i><span class="vh">Does it well: </span>Not charged yet, 24 hour refund</td>
+ <td class="me" data-l="Evolve today"><i class="dt f"></i><span class="vh">Does it well: </span>Not charged yet, free cancellation date</td></tr>
+<tr><td class="n">Availability</td>
+ <td data-l="Airbnb"><i class="dt f"></i><span class="vh">Does it well: </span>Inline calendar</td>
+ <td data-l="Vrbo"><i class="dt u"></i><span class="vh">Not confirmed: </span>Pages blocked automated viewing</td>
+ <td data-l="Vacasa"><i class="dt p"></i><span class="vh">Partly: </span>A Check availability button</td>
+ <td class="me" data-l="Evolve today"><i class="dt n"></i><span class="vh">Not offered: </span>Dates are a form field</td></tr>
+<tr><td class="n">Social proof</td>
+ <td data-l="Airbnb"><i class="dt f"></i><span class="vh">Does it well: </span>Guest favorite badge, 4.93 from 270</td>
+ <td data-l="Vrbo"><i class="dt f"></i><span class="vh">Does it well: </span>Score out of 10, labeled Exceptional</td>
+ <td data-l="Vacasa"><i class="dt p"></i><span class="vh">Partly: </span>Rating and review count</td>
+ <td class="me" data-l="Evolve today"><i class="dt p"></i><span class="vh">Partly: </span>4 reviews, all labeled as from Vrbo</td></tr>
+<tr><td class="n">Group decisions</td>
+ <td data-l="Airbnb"><i class="dt p"></i><span class="vh">Partly: </span>Save and Share</td>
+ <td data-l="Vrbo"><i class="dt f"></i><span class="vh">Does it well: </span>Trip Boards with votes and comments</td>
+ <td data-l="Vacasa"><i class="dt n"></i><span class="vh">Not offered: </span>Save only</td>
+ <td class="me" data-l="Evolve today"><i class="dt p"></i><span class="vh">Partly: </span>Save and Share, one person at a time</td></tr>
+</tbody>
+</table></div>
+<div class="legend rise" aria-label="Legend"><span><i class="dt f"></i>Does it well</span><span><i class="dt p"></i>Partly</span><span><i class="dt n"></i>Not offered</span><span><i class="dt u"></i>Not confirmed</span></div>
+<p class="statement rise">Evolve already matches the best of them on price display and risk at the button. The gaps are availability, proof and group tools.</p>
+</div></section>
+
+<!-- ── 08b What each site says at the button ── -->
+<section class="slide" id="buttons"><div class="inner">
+<h2 class="rise">What each site says at the price and the button</h2><div class="divider rise"></div>
+<p class="sub rise">Four booking areas, drawn side by side with the wording I found on each. The guest decides here, so this is where the doubt either gets answered or doesn't.</p>
+<div class="bcards rise">
+  <div class="bc">
+    <span class="bc-site">Airbnb</span>
+    <div class="bc-r"><span class="bc-l">Price</span><p>"Prices include all fees" above the booking card</p></div>
+    <div class="bc-r"><span class="bc-l">Best price claim</span><p class="none">None. It's the marketplace.</p></div>
+    <div class="bc-r"><span class="bc-l">Above the button</span><p>"$0 today · Free cancellation before Feb 10"</p></div>
+    <div class="bc-btn">Reserve</div>
+    <div class="bc-r"><span class="bc-l">Proof</span><p>"Guest favorite" badge, 4.93 from 270 reviews on the home I checked</p></div>
+  </div>
+  <div class="bc">
+    <span class="bc-site">Vrbo</span>
+    <div class="bc-r"><span class="bc-l">Price</span><p>All fees included up front, taxes added at checkout</p></div>
+    <div class="bc-r"><span class="bc-l">Best price claim</span><p class="none">None. It's the marketplace.</p></div>
+    <div class="bc-r"><span class="bc-l">Above the button</span><p>Promotes booking protection and 24/7 support</p></div>
+    <div class="bc-btn unk">Button not confirmed</div>
+    <div class="bc-r"><span class="bc-l">Proof</span><p>Score out of 10, labeled "Exceptional"</p></div>
+  </div>
+  <div class="bc">
+    <span class="bc-site">Vacasa (direct)</span>
+    <div class="bc-r"><span class="bc-l">Price</span><p>Average nightly rate until dates are picked</p></div>
+    <div class="bc-r"><span class="bc-l">Best price claim</span><p>"Book directly for the lowest rates" next to the booking panel</p></div>
+    <div class="bc-r"><span class="bc-l">Above the button</span><p>"You won't be charged yet," 24 hour full refund window</p></div>
+    <div class="bc-btn">Check availability</div>
+    <div class="bc-r"><span class="bc-l">Proof</span><p>Rating and review count</p></div>
+  </div>
+  <div class="bc me">
+    <span class="bc-site">Evolve today</span>
+    <div class="bc-r"><span class="bc-l">Price</span><p>Total, "includes taxes &amp; fees," with a line item breakdown</p></div>
+    <div class="bc-r"><span class="bc-l">Best price claim</span><p>"Count on the best rates" in a general block lower on the page</p></div>
+    <div class="bc-r"><span class="bc-l">Under the button</span><p>"You won't be charged yet." and free cancellation until a date</p></div>
+    <div class="bc-btn">Book Now</div>
+    <div class="bc-r"><span class="bc-l">Proof</span><p>4 reviews, each labeled "originally posted on Vrbo"</p></div>
+  </div>
+</div>
+<p class="foot rise">Wording quoted or paraphrased from the pages I walked on Dec 1, 2026. Layout simplified and not to scale. Vrbo listing pages blocked automated viewing, so its button and calendar are not confirmed. The detail and the opportunity for each row are on the next slide.</p>
+</div></section>
+
 <!-- ── 08 Competitors ── -->
 <section class="slide" id="competitors"><div class="inner">
 <h2 class="rise">How others handle the same moment</h2><div class="divider rise"></div>
 <div class="tablewrap rise"><table>
 <tr><th>Pattern</th><th>Airbnb</th><th>Vrbo</th><th>Vacasa (direct)</th><th class="opp">Opportunity</th></tr>
 <tr><td class="n">Price display</td><td>"Prices include all fees" above the booking card.</td><td>All fees included upfront; taxes added at checkout.</td><td>Shows average nightly rate until dates are picked.</td><td class="opp">Evolve already includes taxes. Make it legible at the price.</td></tr>
-<tr><td class="n">Best price claim</td><td>None. It's the marketplace.</td><td>None. It's the marketplace.</td><td>"Book directly for the lowest rates" next to the booking panel.</td><td class="opp">Put proof next to the price with a same-home comparison.</td></tr>
-<tr><td class="n">Risk at the button</td><td>"$0 today · Free cancellation before Feb 10" above Reserve.</td><td>Promotes booking protection and 24/7 support.</td><td>"You won't be charged yet," 24-hour full refund window.</td><td class="opp">Keep "You won't be charged yet" with cancellation terms tied to selected dates.</td></tr>
+<tr><td class="n">Best price claim</td><td>None. It's the marketplace.</td><td>None. It's the marketplace.</td><td>"Book directly for the lowest rates" next to the booking panel.</td><td class="opp">Put proof next to the price with a same home comparison.</td></tr>
+<tr><td class="n">Risk at the button</td><td>"$0 today · Free cancellation before Feb 10" above Reserve.</td><td>Promotes booking protection and 24/7 support.</td><td>"You won't be charged yet," 24 hour full refund window.</td><td class="opp">Keep "You won't be charged yet" with cancellation terms tied to selected dates.</td></tr>
 <tr><td class="n">Availability</td><td>Inline calendar on the listing.</td><td>Not confirmed: pages blocked automated viewing.</td><td>"Check availability" button.</td><td class="opp">Inline calendar with nightly prices and a live sync timestamp.</td></tr>
 <tr><td class="n">Social proof</td><td>"Guest favorite" badge. 4.93 from 270 reviews on the home I checked.</td><td>Score out of 10, labeled "Exceptional."</td><td>Rating and review count.</td><td class="opp">All verified reviews, labeled by which platform they came from.</td></tr>
 <tr><td class="n">Group decisions</td><td>Save and Share on the listing.</td><td>Trip Boards: invite by link, vote, comment.</td><td>Save only.</td><td class="opp">A shared trip link with total, dates and cost per person. Votes without an account.</td></tr>
@@ -173,12 +325,12 @@
 <section class="slide" id="decisions"><div class="inner">
 <h2 class="rise">What I changed and why</h2><div class="divider rise"></div>
 <div class="decisions rise">
-  <div class="dec"><span class="k">1</span><h3>Lead with the total</h3><p>The all-in total is the biggest number on the page. Nightly rate is secondary. One number to compare, matching the search results card and checkout. No math, no surprise.</p></div>
+  <div class="dec"><span class="k">1</span><h3>Lead with the total</h3><p>The all in total is the biggest number on the page. Nightly rate is secondary. One number to compare, matching the search results card and checkout. No math, no surprise.</p></div>
   <div class="dec"><span class="k">2</span><h3>Price proof next to the price</h3><p>"Lowest total for this home" with a same home, same dates comparison one tap away. No promotion, just why booking direct costs less. Removes the reason to leave and check a partner site.</p></div>
-  <div class="dec"><span class="k">3</span><h3>A calendar you can browse</h3><p>A live two-month view with nightly prices and "synced 2 min ago," plus a flexible dates option. Guests comparing dates stay on the page instead of going elsewhere to find this.</p></div>
+  <div class="dec"><span class="k">3</span><h3>A calendar you can browse</h3><p>A live two month view with nightly prices and "synced 2 min ago," plus a flexible dates option. Guests comparing dates stay on the page instead of going elsewhere to find this.</p></div>
   <div class="dec"><span class="k">4</span><h3>Answer fit before the guest has to ask</h3><p>"Will it work for your group?" maps beds and baths to their party size. All reviews shown, labeled by source. Addresses thin proof and the unspoken fit question at once.</p></div>
-  <div class="dec"><span class="k">5</span><h3>Share with the group</h3><p>A trip link with the total, dates and cost per person. Co-travelers vote and ask questions without creating an account. The decision can happen in the group chat and return here.</p></div>
-  <div class="dec"><span class="k">6</span><h3>Give non-ready guests a reason to return</h3><p>Save dates sends a notification only when something real changes: a vote, a price change, or nearby dates booking up. The return banner shows the same total they left with. No fake urgency.</p></div>
+  <div class="dec"><span class="k">5</span><h3>Share with the group</h3><p>A trip link with the total, dates and cost per person. People traveling together vote and ask questions without creating an account. The decision can happen in the group chat and return here.</p></div>
+  <div class="dec"><span class="k">6</span><h3>Give guests who are not ready a reason to return</h3><p>Save dates sends a notification only when something real changes: a vote, a price change, or nearby dates booking up. The return banner shows the same total they left with. No fake urgency.</p></div>
 </div>
 </div></section>
 
@@ -189,7 +341,7 @@
 <div class="flow rise">
   <a class="shot" href="prototype/#search"><span class="frame"><img src="assets/screens/1-search.jpg" alt="Search results" loading="lazy"></span><span class="st">1 · Before</span><span class="sd">Search results. Guest arrives with dates and party size. Ridgeline Hideaway is the top pick.</span></a>
   <a class="shot" href="prototype/#home"><span class="frame"><img src="assets/screens/2-home.jpg" alt="Redesigned home page" loading="lazy"></span><span class="st">2 · Drop off point</span><span class="sd">The redesigned home page: total, price proof, live calendar, group fit, and a path forward.</span></a>
-  <a class="shot" href="prototype/#share"><span class="frame"><img src="assets/screens/3-share.jpg" alt="Group share view" loading="lazy"></span><span class="st">3 · Group share</span><span class="sd">What the group sees: same price, per-person cost, votes and questions.</span></a>
+  <a class="shot" href="prototype/#share"><span class="frame"><img src="assets/screens/3-share.jpg" alt="Group share view" loading="lazy"></span><span class="st">3 · Group share</span><span class="sd">What the group sees: same price, cost per person, votes and questions.</span></a>
   <a class="shot" href="prototype/#return"><span class="frame"><img src="assets/screens/4-return.jpg" alt="Return email" loading="lazy"></span><span class="st">4 · Return</span><span class="sd">An honest update and a return banner that picks up where they stopped.</span></a>
   <a class="shot" href="prototype/#checkout"><span class="frame"><img src="assets/screens/5-checkout.jpg" alt="Checkout" loading="lazy"></span><span class="st">5 · Checkout</span><span class="sd">Checkout with the same total. Confidence carries into point C.</span></a>
 </div>
@@ -243,7 +395,7 @@
   <ul class="list">
     <li><span><b>Who's actually dropping off.</b> How many leave before selecting dates vs. after seeing the total?</span></li>
     <li><span><b>Traffic mix.</b> Share of mobile, AI referred and partner reverse search. This changes which fix matters most.</span></li>
-    <li><span><b>Policy variation.</b> Cancellation and payment terms differ by home, so the prototype uses one placeholder line instead of a generated timeline.</span></li>
+    <li><span><b>Policy variation.</b> Cancellation and payment terms differ by home, so the prototype timeline is illustrative and would need to be generated from each home's real policy.</span></li>
     <li><span><b>Price display rules.</b> Requirements differ by state and country.</span></li>
   </ul>
 </div>
