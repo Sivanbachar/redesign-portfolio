@@ -83,6 +83,7 @@ body.notes .notes-panel{display:block}
 .card:hover{text-decoration:none}
 .card .ph{aspect-ratio:4/3;background:#ddd center/cover;border-radius:6px;position:relative}
 .card .ph .heart{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.card .ph .pick{position:absolute;left:10px;top:10px;background:var(--teal-bg);color:var(--teal-dd);border:1px solid var(--teal-line);font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;line-height:1.2;z-index:1}
 .card .meta{padding:10px 2px 0}
 .card .t{font-weight:700;font-size:15.5px;line-height:1.35;margin:2px 0}
 .card .s{font-size:13px;color:var(--ink2)}
