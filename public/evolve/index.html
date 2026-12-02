@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolve case study · Sivan Baum</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/deck.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="hint"><span class="keys"><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><a href="prototype/">Open prototype ›</a></div>
+<nav class="dots" id="dots" aria-label="Sections"></nav>
+<main>
+
+<section class="slide" id="intro"><div class="inner">
+<p class="badge rise">Evolve · Design exercise · 2026</p>
+<h1 class="rise">Getting more guests from a home they like to a booking they trust</h1>
+<div class="divider rise"></div>
+<p class="lead rise">A take home exercise on the Evolve direct booking flow by Sivan Baum, senior product designer. I chose drop off point B, property detail page to checkout, and redesigned the moments before, at and after it.</p>
+<div class="meta-row rise"><div><span class="mk">Time box</span><span class="mv">2 to 3 hours</span></div><div><span class="mk">Focus</span><span class="mv">Drop off point B</span></div><div><span class="mk">Deliverables</span><span class="mv">Prototype · Video · Source</span></div></div>
+<div class="rise"><a class="btn" href="prototype/">Open the clickable prototype ›</a> <a class="btn ghost" href="#brief">Read the thinking ↓</a></div>
+</div></section>
+
+<section class="slide" id="brief"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">The brief</span></div>
+<h2 class="rise">The challenge</h2><div class="divider rise"></div>
+<p class="prompt rise">"Get more guests from the first look at Evolve.com or a property on Evolve.com to a confirmed booking, without relying on promotions or price cuts."</p>
+<p class="lead rise">Guests arrive from search engines, AI assistants, partner sites and past stays. Some are comparing homes and dates, some are ready to book, and more than one person is often deciding. Booking direct already gives guests the best price. The design has to make that price, and the availability, easy to believe.</p>
+<div class="spine rise"><span class="label sm">Design goal</span><p>Help a guest who likes a home answer three questions on one page, <em>is this the real price, are my dates really open, will my group agree</em>, and give them a way forward even when the answer is "not yet".</p></div>
+</div></section>
+
+<section class="slide" id="funnel"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">Where guests drop off</span></div>
+<h2 class="rise">2 out of every 100 guests book</h2><div class="divider rise"></div>
+<p class="lead rise">Using the brief's figures, per 1,000 guests who start a search:</p>
+<div class="funnel rise">
+<div class="frow"><span class="fl">Search results</span><span class="bar"><i data-w="100"></i></span><span class="fv">1,000</span></div>
+<div class="frow"><span class="fl">A · Open a home</span><span class="bar"><i data-w="50"></i></span><span class="fv">500<small>50%</small></span></div>
+<div class="frow hot"><span class="fl">B · Start checkout</span><span class="bar"><i data-w="5"></i></span><span class="fv">50<small>10%</small></span></div>
+<div class="frow"><span class="fl">C · Confirmed booking</span><span class="bar"><i data-w="2"></i></span><span class="fv">20<small>40%</small></span></div>
+</div>
+<div class="callout rise"><span class="label">The math</span><p>50% × 10% × 40% = 2% end to end. B loses 450 of those 1,000 guests, and every one of them had already found a specific home they wanted to look at.</p></div>
+</div></section>
+
+<section class="slide" id="why"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">The choice</span></div>
+<h2 class="rise">Why B, and not A or C</h2><div class="divider rise"></div>
+<div class="cards rise">
+<div class="card"><span class="label sm">A · Results to home</span><div class="num">50%</div><p>Already healthy for a browsing step. Much of what moves it is inventory, ranking and photography, which is less about the booking experience and harder to change in a design test.</p></div>
+<div class="card pick"><span class="label sm">B · Home to checkout</span><div class="num">10%</div><p>The biggest absolute loss and the most headroom. This is where the guest decides if the price and availability are real, and where reverse searchers compare us with the partner listing. Fixing trust here also sends better prepared guests into C.</p></div>
+<div class="card"><span class="label sm">C · Checkout to booking</span><div class="num">40%</div><p>Fewer guests reach it, so each point of lift is worth less in absolute bookings. Much of the loss is payment and form friction, and some is price shock that really starts on the home page.</p></div>
+</div>
+<div class="spine rise"><p>Because the steps multiply, every point added at B carries straight through to revenue. Moving B from 10% to 12% turns 20 bookings into 24 for the same traffic, <em>a 20% lift with no discount</em>. Getting the same 4 bookings from C would need 40% to become 48%.</p></div>
+</div></section>
+
+<section class="slide" id="hypotheses"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">Hypotheses</span></div>
+<h2 class="rise">What I think is causing it</h2><div class="divider rise"></div>
+<p class="sub rise">I don't have Evolve's research, analytics or session data, so these are hypotheses to test, not findings. They come from the brief and from looking at evolve.com and competitors as a guest.</p>
+<div class="cards rise">
+<div class="card"><span class="label sm">H1 · Price doubt</span><p>Guests don't believe the direct total is the best one, so they leave to check Airbnb or Vrbo and book there, or not at all. Guests who reverse search from a partner are the most likely to do this.</p></div>
+<div class="card"><span class="label sm">H2 · Availability doubt</span><p>Open dates sit behind a date picker. Guests comparing dates can't see which nights work or what they cost, so they leave to compare elsewhere.</p></div>
+<div class="card"><span class="label sm">H3 · The group isn't here</span><p>One person finds the home, but the decision happens in a group chat. Without an easy way to share the price and dates, the session ends and rarely comes back.</p></div>
+<div class="card"><span class="label sm">H4 · Thin proof</span><p>The same home can have more reviews on a partner site than on evolve.com, which makes direct look riskier even when it is cheaper.</p></div>
+<div class="card"><span class="label sm">H5 · Not ready yet</span><p>Early researchers aren't going to book today. If we give them no reason to return, we lose them for good, even when they would have booked later.</p></div>
+<div class="card"><span class="label sm">Assumptions</span><p>Most traffic is mobile. Many guests compare several homes and dates. The 10% figure includes guests who never had dates selected. All need checking against real data.</p></div>
+</div>
+</div></section>
+
+<section class="slide" id="today"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">Evolve today</span></div>
+<h2 class="rise">What a guest sees on evolve.com now</h2><div class="divider rise"></div>
+<p class="sub rise">From one public home page on desktop and mobile, viewed as a guest on Dec 1, 2026. A small sample, so treat as observations.</p>
+<div class="two-col rise">
+<div><span class="label">Already strong</span><ul class="list">
+<li><span>The <b>total includes taxes and fees</b>, with a full line item breakdown in the booking panel.</span></li>
+<li><span><b>"You won't be charged yet"</b>, a split payment schedule and a free cancellation date sit under Book Now.</span></li>
+<li><span>A clear <b>cancellation timeline</b> with exact refund dates.</span></li>
+<li><span><b>Save</b> and <b>Share</b> are on the page, and some partner reviews are imported and labeled.</span></li>
+</ul></div>
+<div><span class="label">Gaps against the hypotheses</span><ul class="list">
+<li><span>The <b>best rate</b> claim lives in a general "Evolve difference" block, not next to the price.</span></li>
+<li><span><b>No visible availability calendar</b> on the page. Dates are a field, not something you can browse.</span></li>
+<li><span>The home I viewed showed <b>4 reviews</b>, all originally posted on Vrbo.</span></li>
+<li><span>Save and Share are <b>single person</b> tools. Nothing helps a group decide or brings the guest back.</span></li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="slide" id="competitors"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">Competitive analysis</span></div>
+<h2 class="rise">How others handle the same moment</h2><div class="divider rise"></div>
+<div class="tablewrap rise"><table>
+<tr><th>Pattern</th><th>Airbnb</th><th>Vrbo</th><th>Direct sites (Vacasa)</th><th class="opp">Opportunity for Evolve</th></tr>
+<tr><td class="n">Price display</td><td>"Prices include all fees" above the booking card. Total for the stay is the headline.</td><td>Upfront price includes all fees; taxes are added at checkout, per its help center.</td><td>Average nightly rate until dates are picked. "Select date to see pricing".</td><td class="opp">Evolve already includes taxes too. Say so louder, it is a real edge.</td></tr>
+<tr><td class="n">Best price claim</td><td>None, it is the marketplace.</td><td>None, it is the marketplace.</td><td>"Book directly for the lowest rates" next to the booking box.</td><td class="opp">Put the proof next to the price, with a same home comparison.</td></tr>
+<tr><td class="n">Risk at the button</td><td>"$0 today · Free cancellation before Feb 10" right above Reserve.</td><td>Promotes booking protection and 24/7 support in its marketing.</td><td>"You won't be charged yet" and a 24 hour full refund window.</td><td class="opp">Evolve has this. Keep it, tighten it, repeat it in checkout.</td></tr>
+<tr><td class="n">Availability</td><td>Inline calendar on the page.</td><td>Not checked. Listing pages blocked automated viewing.</td><td>"Check availability" button.</td><td class="opp">Inline calendar with nightly prices and a sync time.</td></tr>
+<tr><td class="n">Social proof</td><td>"Guest favorite" badge, 4.93 from 270 reviews on the home I viewed.</td><td>Score out of 10 with a label like "Exceptional".</td><td>Rating and review count.</td><td class="opp">Show every verified review, labeled by source.</td></tr>
+<tr><td class="n">Group decisions</td><td>Save and Share buttons on the listing.</td><td>Trip Boards: invite by link, add homes, vote, comment, chat.</td><td>Save.</td><td class="opp">Share a trip with price, dates and per person cost. Votes without an account.</td></tr>
+</table></div>
+<p class="statement rise">The marketplaces win on confidence and group tools. Evolve can win on price, if the guest can see and believe it at the moment they decide.</p>
+<p class="foot rise">Sources: public listing pages on airbnb.com and evolve.com, vacasa.com unit pages, and Vrbo help center articles on upfront pricing and Trip Boards, viewed Dec 1, 2026. Vrbo listing pages blocked automated viewing, so the Vrbo column relies on its listing text and help center.</p>
+</div></section>
+
+<section class="slide" id="decisions"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">Key decisions</span></div>
+<h2 class="rise">Six decisions, each tied to a reason guests leave</h2><div class="divider rise"></div>
+<div class="decisions rise">
+<div class="dec"><span class="k">1</span><h3>Lead with the total</h3><p>The all in total for their dates and group is the biggest number on the page. Nightly rate is secondary. <b>Helps H1:</b> one number to compare, and it matches the results card and checkout.</p></div>
+<div class="dec"><span class="k">2</span><h3>Proof next to the price</h3><p>"Lowest total for this home" with a same home, same dates comparison one tap away. No promo or discount, just why direct costs less. <b>Helps H1:</b> removes the reason to go check.</p></div>
+<div class="dec"><span class="k">3</span><h3>Availability you can see</h3><p>A live two month calendar with nightly prices and "synced 2 min ago", plus a flexible dates nudge built on real nightly rates. <b>Helps H2</b> and keeps comparing guests on the page.</p></div>
+<div class="dec"><span class="k">4</span><h3>Answer fit before they ask</h3><p>"Will it work for your group?" maps beds and baths to their party size. Reviews from every channel, labeled by source. <b>Helps H4</b> and the group question.</p></div>
+<div class="dec"><span class="k">5</span><h3>Share with the group</h3><p>A trip link with the same total, dates and per person cost. Co travelers vote and ask questions with no account. <b>Helps H3:</b> the decision happens, then comes back here.</p></div>
+<div class="dec"><span class="k">6</span><h3>Keep the hesitant, honestly</h3><p>Save dates sends a note only when something real changes: a vote, the price, or nearby dates booking up. The return banner restates the same total. <b>Helps H5</b> without fake urgency.</p></div>
+</div>
+</div></section>
+
+<section class="slide" id="flow"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">The prototype</span></div>
+<h2 class="rise">Five connected screens</h2><div class="divider rise"></div>
+<p class="lead rise">Built in Evolve's visual language so it reads as a real proposal. Tap any screen to open it. Turn on Design notes in the prototype for the reasoning behind each element.</p>
+<div class="flow rise">
+<a class="shot" href="prototype/#search"><span class="frame"><img src="assets/screens/1-search.jpg" alt="Search results screen" loading="lazy"></span><span class="st">1 · Before</span><span class="sd">Results. The guest has a short list and arrives with dates and party size.</span></a>
+<a class="shot" href="prototype/#home"><span class="frame"><img src="assets/screens/2-home.jpg" alt="Redesigned home page" loading="lazy"></span><span class="st">2 · Drop off</span><span class="sd">The redesigned home page: total, proof, live calendar, fit, and a way forward.</span></a>
+<a class="shot" href="prototype/#share"><span class="frame"><img src="assets/screens/3-share.jpg" alt="Shared trip group view" loading="lazy"></span><span class="st">3 · After</span><span class="sd">What the group sees: same price, per person cost, votes and answers.</span></a>
+<a class="shot" href="prototype/#return"><span class="frame"><img src="assets/screens/4-return.jpg" alt="Return email and banner" loading="lazy"></span><span class="st">4 · After</span><span class="sd">If they leave: an honest update and a return that picks up where they stopped.</span></a>
+<a class="shot" href="prototype/#checkout"><span class="frame"><img src="assets/screens/5-checkout.jpg" alt="Checkout entry" loading="lazy"></span><span class="st">5 · After</span><span class="sd">Checkout entry with the same total, so the trust carries into C.</span></a>
+</div>
+<p class="foot rise">The home, prices, reviews, availability and partner comparisons in the prototype are fictional examples.</p>
+</div></section>
+
+<section class="slide" id="measure"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">Impact</span></div>
+<h2 class="rise">Expected lift and how I'd measure it</h2><div class="divider rise"></div>
+<div class="kpi rise">
+<div class="card"><span class="label sm">Primary metric</span><div class="num">10% → 11.5%</div><p>Home page to checkout start. My assumption is a 10 to 20% relative lift, so I'd plan the test around 15%.</p></div>
+<div class="card"><span class="label sm">End to end</span><div class="num">2.0% → 2.3%</div><p>If C holds at 40%, that is about 3 more bookings per 1,000 searches, with no change to price.</p></div>
+<div class="card"><span class="label sm">Revenue per visitor</span><div class="num">↑</div><p>Bookings × average booking value per home page visitor. The number the business feels.</p></div>
+</div>
+<div class="two-col rise">
+<div><span class="label">How</span><ul class="list">
+<li><span>A/B test at the visitor level, split and read by device and by traffic source, especially partner reverse searchers.</span></li>
+<li><span>Run for at least two full weekly cycles and until sample size is reached.</span></li>
+<li><span>Track each part: comparison opens, calendar use, nudge clicks, shares, votes, saves and returns from saved or shared trips.</span></li>
+</ul></div>
+<div><span class="label">Guardrails, so we don't win by hurting guests or margin</span><ul class="list">
+<li><span><b>Checkout to booking (C)</b> must not drop. More starts that don't finish is not a win.</span></li>
+<li><span><b>Cancellation rate</b> and <b>refund requests</b> stay flat.</span></li>
+<li><span><b>Support contacts</b> about price or availability go down, not up.</span></li>
+<li><span><b>Average booking value and margin</b> per booking hold, since the flexible dates nudge can shift guests to cheaper nights.</span></li>
+<li><span><b>Guest satisfaction</b> and review scores after the stay hold.</span></li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="slide" id="next"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">If it doesn't work</span></div>
+<h2 class="rise">What I'd try next if the test shows no lift</h2><div class="divider rise"></div>
+<div class="cards two rise">
+<div class="card"><span class="label sm">1 · Look underneath the average</span><p>Split by device, source, new versus returning and party size. A flat result can hide a win on mobile and a loss on desktop, or a win for reverse searchers only.</p></div>
+<div class="card"><span class="label sm">2 · Check which part was used</span><p>If almost nobody opened the comparison or touched the calendar, the idea may be right but the placement wrong. If they used it and still left, the hypothesis is wrong.</p></div>
+<div class="card"><span class="label sm">3 · Ask the guests who leave</span><p>A one question exit survey, "What's stopping you from booking today?", plus session replays on the home page. Five quick guest interviews on how groups decide.</p></div>
+<div class="card"><span class="label sm">4 · Test the pieces alone</span><p>Run price proof, the calendar and group sharing as separate tests to find the one doing the work, then try a stronger version of it, such as a price match promise if the numbers support it.</p></div>
+</div>
+</div></section>
+
+<section class="slide" id="risks"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">Risks and unknowns</span></div>
+<h2 class="rise">What I'd want to research before building</h2><div class="divider rise"></div>
+<div class="two-col rise">
+<ul class="list">
+<li><span><b>Rate parity.</b> Is direct actually the lowest total for every home and date? Can we show partner prices under our partner agreements?</span></li>
+<li><span><b>Availability sync.</b> How fresh is the calendar against partner bookings? A "synced" label we can't back up is worse than none.</span></li>
+<li><span><b>Sending guests away.</b> Does naming partners remind guests to go check them? Worth testing the comparison closed versus open.</span></li>
+<li><span><b>Review rights.</b> Can we display reviews from every channel, and how do owners feel about it?</span></li>
+</ul>
+<ul class="list">
+<li><span><b>Who drops off.</b> How many leave without ever choosing dates, and how many leave after seeing the total?</span></li>
+<li><span><b>Traffic mix.</b> Share of mobile, AI assistant and partner reverse search traffic, which changes what matters most.</span></li>
+<li><span><b>Policy variety.</b> Cancellation and payment terms differ by home, so the plain words version has to be generated, not written.</span></li>
+<li><span><b>Price display rules.</b> Requirements differ by state and country.</span></li>
+</ul>
+</div>
+</div></section>
+
+<section class="slide" id="ai"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">AI workflow</span></div>
+<h2 class="rise">How I used AI</h2><div class="divider rise"></div>
+<div class="draft rise"><span class="label sm">Draft · edit before sharing</span>
+<div class="two-col" style="margin-top:8px">
+<div><span class="label">Where it sped me up</span><ul class="list">
+<li><span>Capturing and summarizing competitor home pages as a guest, so I could spend my time on patterns, not screenshots.</span></li>
+<li><span>Turning my sketches and decisions into a working, clickable prototype in Evolve's style within the time box.</span></li>
+<li><span>Drafting this narrative and the video script from my outline.</span></li>
+</ul></div>
+<div><span class="label">Where it slowed me down</span><ul class="list">
+<li><span>Generic first drafts that needed restraint to feel like a real booking product.</span></li>
+<li><span>Checking every claim and number so nothing invented slipped in.</span></li>
+<li><span>Some sites block automated viewing, so I verified those patterns by hand.</span></li>
+</ul></div>
+</div></div>
+</div></section>
+
+<section class="slide" id="close"><div class="inner">
+<div class="meta rise"><p class="badge">Evolve · Design exercise · 2026</p><span class="phase">Wrap up</span></div>
+<h2 class="rise">With more time</h2><div class="divider rise"></div>
+<ul class="list rise">
+<li><span>Pull real funnel data by device and source to confirm where in the home page guests leave.</span></li>
+<li><span>Test the group share flow with three or four real travel groups.</span></li>
+<li><span>Design the owner side of review sharing, and the payment step (C) to match.</span></li>
+</ul>
+<div class="rise"><a class="btn" href="prototype/">Open the prototype ›</a> <a class="btn ghost" href="#intro">Back to the top ↑</a></div>
+<p class="foot rise">Sivan Baum · builtbysivan.com · Photos in the prototype come from Openverse under Creative Commons licenses, credited in the source.</p>
+</div></section>
+
+</main>
+<script src="assets/deck.js"></script>
+</body>
+</html>

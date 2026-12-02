@@ -1,16 +1,47 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "redirects": [
+    {
+      "source": "/evolve",
+      "destination": "/evolve/",
+      "permanent": true
+    },
+    {
+      "source": "/evolve/prototype",
+      "destination": "/evolve/prototype/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/evolve/",
+      "destination": "/evolve/index.html"
+    },
+    {
+      "source": "/evolve/prototype/",
+      "destination": "/evolve/prototype/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/images/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, no-cache, s-maxage=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, no-cache, s-maxage=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/audio/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     }
   ]

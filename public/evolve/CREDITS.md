@@ -1,0 +1,13 @@
+# Photo credits
+
+All photos are used under the licenses below, found through Openverse (openverse.org). They stand in for a fictional listing. Files are in prototype/img.
+
+* Home exterior: photo by wwarby, BY 2.0, https://www.flickr.com/photos/26782864@N00/1559993154
+* Hot tub view: photo by smokymountainscom, BY 2.0, https://www.flickr.com/photos/156154151@N04/39134907250
+* Living room: photo by wwarby, BY 2.0, https://www.flickr.com/photos/26782864@N00/1559132719
+* Kitchen: photo by wwarby, BY 2.0, https://www.flickr.com/photos/26782864@N00/1559996196
+* Bedroom: photo by vastateparksstaff, BY 2.0, https://www.flickr.com/photos/37922399@N05/5857379153
+* Results card, chalet: photo by Our Home At, BY 2.0, https://www.flickr.com/photos/43814362@N02/4033195075
+* Results card, modern cabin: photo by unknown, CC0 1.0, https://www.rawpixel.com/image/5919896
+* Results card, lodge: photo by Our Home At, BY 2.0, https://www.flickr.com/photos/43814362@N02/4033228733
+
