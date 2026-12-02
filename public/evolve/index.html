@@ -63,11 +63,11 @@
     <ol class="toc">
       <li>The brief</li>
       <li>Funnel math: why I chose point B</li>
-      <li>Why guests leave: five hypotheses</li>
+      <li>Why guests leave: seven hypotheses</li>
       <li>Current state: what works, what doesn't</li>
       <li>Competitive review: Airbnb, Vrbo, Vacasa</li>
       <li>Six design decisions</li>
-      <li>Five screens: the prototype</li>
+      <li>The prototype in practice</li>
       <li>Measurement plan</li>
       <li>What to verify before building</li>
     </ol>
@@ -122,14 +122,15 @@
 <!-- ── 06 Hypotheses ── -->
 <section class="slide" id="hypotheses"><div class="inner">
 <h2 class="rise">Why guests leave before booking</h2><div class="divider rise"></div>
-<p class="sub rise">These are hypotheses to test, not findings. I don't have Evolve's analytics. They come from the brief and from walking the site as a guest.</p>
-<div class="cards rise">
-  <div class="card"><span class="label sm">Price doubt</span><p>Guests don't believe direct is the best price, so they leave to check Airbnb or Vrbo. Guests who arrived via a partner site are most likely to do this.</p></div>
-  <div class="card"><span class="label sm">Availability doubt</span><p>Open dates are behind a form field. Guests comparing options can't browse which nights work or what they cost, so they go find that information elsewhere.</p></div>
-  <div class="card"><span class="label sm">The group isn't here</span><p>One person finds the home, but the decision happens in a group chat. Without a way to share price and dates, the session ends and rarely comes back.</p></div>
-  <div class="card"><span class="label sm">Thin proof</span><p>The same home often has more reviews on a partner site. That makes booking direct feel riskier, even when it's cheaper.</p></div>
-  <div class="card"><span class="label sm">Not ready yet</span><p>Some guests are still researching. Without a reason to return, we lose them, even if they would have booked later.</p></div>
-  <div class="card"><span class="label sm">Assumptions to verify</span><p>Most traffic is mobile. The 10% rate likely includes guests who never selected dates. The real breakdown needs session data to confirm.</p></div>
+<p class="sub rise">These are my hypotheses to test, not findings. I don't have Evolve's analytics.</p>
+<div class="cards seven rise">
+  <div class="card"><span class="label sm">Proof this is a real listing, with guest reviews</span><p>Guests need to see that the home is real, and to see reviews from people who stayed.</p></div>
+  <div class="card"><span class="label sm">Not enough information, or a feeling it's unreliable</span><p>If details feel thin or hard to trust, guests leave to find clearer answers elsewhere.</p></div>
+  <div class="card"><span class="label sm">Easy to book, and easy to share with the group</span><p>Booking should be simple, including instant booking, and it should be easy to share the home so the group can coordinate.</p></div>
+  <div class="card"><span class="label sm">A clear picture of the cancellation policy</span><p>Guests want to see, at a glance, what they can get back and until when.</p></div>
+  <div class="card"><span class="label sm">Not knowing how this stacks up against other listings or competitors</span><p>Without a clear comparison, guests leave to check how this home and this price compare.</p></div>
+  <div class="card"><span class="label sm">Not ready yet</span><p>Some guests are still researching. Without a reason to come back, we lose them.</p></div>
+  <div class="card"><span class="label sm">Filtering for preferences and niche needs</span><p>Guests need to filter for what matters to them, like pets being allowed or flexible cancellation.</p></div>
 </div>
 </div></section>
 
@@ -165,14 +166,19 @@
 <figure class="audit rise">
   <div class="au-grid">
     <div class="wf" aria-hidden="true">
-      <div class="wf-bar"><span>Evolve home page today</span><span class="wf-tag">Redrawn from my notes, not a screenshot</span></div>
+      <div class="wf-bar"><span>Evolve today</span><span class="wf-tag">Redrawn from my notes, not a screenshot</span></div>
+      <div class="wf-search">
+        <span class="wf-h">On search</span>
+        <span class="wf-filters"><span>Beds and bath</span><span>Price</span><span>Property type</span><span>Amenities</span><span>More filters</span></span>
+        <b class="pin gap">10</b>
+      </div>
       <div class="wf-body">
         <div class="wf-main">
           <div class="wf-photos"><i></i><i></i><i></i></div>
           <div class="wf-blk wf-title">
             <span class="wf-chip">HOUSE</span>
             <span class="ln w70"></span><span class="ln w45"></span>
-            <div class="wf-btns"><span>Save</span><span>Share</span><b class="pin gap">8</b></div>
+            <div class="wf-btns"><span>Save<b class="pin gap">9</b></span><span>Share<b class="pin gap">8</b></span></div>
           </div>
           <div class="wf-blk">
             <span class="wf-h">Cancellation and refund policy</span>
@@ -208,16 +214,18 @@
     </div>
     <ol class="au-notes">
       <li class="ok"><b class="pin ok">1</b><div><span class="tag">Works</span><p>The total includes taxes and fees, with a line item breakdown in the booking panel.</p></div></li>
-      <li class="ok"><b class="pin ok">2</b><div><span class="tag">Works</span><p>"You won't be charged yet," a split payment option and a free cancellation date under Book Now.</p></div></li>
-      <li class="ok"><b class="pin ok">3</b><div><span class="tag">Works</span><p>A clear cancellation timeline with exact refund dates.</p></div></li>
-      <li class="ok"><b class="pin ok">4</b><div><span class="tag">Works</span><p>Partner reviews are imported and labeled by source.</p></div></li>
-      <li class="gap"><b class="pin gap">5</b><div><span class="tag">Gap</span><p>The best rate claim sits in a general block lower on the page, not next to the price. <em>Price doubt</em></p></div></li>
-      <li class="gap"><b class="pin gap">6</b><div><span class="tag">Gap</span><p>No visible calendar. Dates are a form field, not something you can browse. <em>Availability doubt</em></p></div></li>
-      <li class="gap"><b class="pin gap">7</b><div><span class="tag">Gap</span><p>The home I viewed had 4 reviews, all originally posted on Vrbo. <em>Thin proof</em></p></div></li>
-      <li class="gap"><b class="pin gap">8</b><div><span class="tag">Gap</span><p>Save and Share are single person tools. Nothing helps a group decide or gives a hesitant guest a reason to return. <em>The group isn't here, Not ready yet</em></p></div></li>
+      <li class="ok"><b class="pin ok">2</b><div><span class="tag">Works</span><p>"You won't be charged yet," a split payment option and a free cancellation date under Book Now. <em>A clear picture of the cancellation policy</em></p></div></li>
+      <li class="ok"><b class="pin ok">3</b><div><span class="tag">Works</span><p>A clear cancellation timeline with exact refund dates. <em>A clear picture of the cancellation policy</em></p></div></li>
+      <li class="ok"><b class="pin ok">4</b><div><span class="tag">Works</span><p>Partner reviews are imported and labeled by source. <em>Proof this is a real listing, with guest reviews</em></p></div></li>
+      <li class="gap"><b class="pin gap">5</b><div><span class="tag">Gap</span><p>The best rate claim sits in a general block lower on the page, not next to the price. I did not see a comparison to other listings or to competitors at the moment the guest is deciding. <em>Not knowing how this stacks up</em></p></div></li>
+      <li class="gap"><b class="pin gap">6</b><div><span class="tag">Gap</span><p>No visible calendar. Dates are a form field, not something you can browse. <em>Not enough information</em></p></div></li>
+      <li class="gap"><b class="pin gap">7</b><div><span class="tag">Gap</span><p>The home I viewed had 4 reviews, all originally posted on Vrbo. <em>Proof this is a real listing, with guest reviews</em></p></div></li>
+      <li class="gap"><b class="pin gap">8</b><div><span class="tag">Gap</span><p>Share is a single person tool. Nothing on the page helps a group coordinate. <em>Easy to book, and easy to share with the group</em></p></div></li>
+      <li class="gap"><b class="pin gap">9</b><div><span class="tag">Gap</span><p>Save exists, but I did not see a path that gives a guest who is not ready a reason to come back. <em>Not ready yet</em></p></div></li>
+      <li class="gap"><b class="pin gap">10</b><div><span class="tag">Gap</span><p>On search, guests can filter for pets and many amenities. I did not find a filter for flexible cancellation. <em>Filtering for preferences and niche needs</em></p></div></li>
     </ol>
   </div>
-  <figcaption class="foot">Numbered pins match the notes. Blue pins are what already works. Orange pins are gaps. The layout is a simplified redraw of one public home page, not a screenshot, and it carries no logos or photos.</figcaption>
+  <figcaption class="foot">Numbered pins match the notes. Blue pins are what already works. Orange pins are gaps. The home page is a simplified redraw, not a screenshot, and it carries no logos or photos. Pin 10 is from the search page, checked again on Dec 2, 2026.</figcaption>
 </figure>
 </div></section>
 
@@ -328,7 +336,7 @@
   <div class="dec"><span class="k">1</span><h3>Lead with the total</h3><p>The all in total is the biggest number on the page. Nightly rate is secondary. One number to compare, matching the search results card and checkout. No math, no surprise.</p></div>
   <div class="dec"><span class="k">2</span><h3>Price proof next to the price</h3><p>"Lowest total for this home" with a same home, same dates comparison one tap away. No promotion, just why booking direct costs less. Removes the reason to leave and check a partner site.</p></div>
   <div class="dec"><span class="k">3</span><h3>A calendar you can browse</h3><p>A live two month view with nightly prices and "synced 2 min ago," plus a flexible dates option. Guests comparing dates stay on the page instead of going elsewhere to find this.</p></div>
-  <div class="dec"><span class="k">4</span><h3>Answer fit before the guest has to ask</h3><p>"Will it work for your group?" maps beds and baths to their party size. All reviews shown, labeled by source. Addresses thin proof and the unspoken fit question at once.</p></div>
+  <div class="dec"><span class="k">4</span><h3>Answer fit before the guest has to ask</h3><p>"Will it work for your group?" maps beds and baths to their party size. All reviews shown, labeled by source. Addresses the need to see real guest reviews, and the unspoken fit question, at once.</p></div>
   <div class="dec"><span class="k">5</span><h3>Share with the group</h3><p>A trip link with the total, dates and cost per person. People traveling together vote and ask questions without creating an account. The decision can happen in the group chat and return here.</p></div>
   <div class="dec"><span class="k">6</span><h3>Give guests who are not ready a reason to return</h3><p>Save dates sends a notification only when something real changes: a vote, a price change, or nearby dates booking up. The return banner shows the same total they left with. No fake urgency.</p></div>
 </div>
@@ -336,15 +344,16 @@
 
 <!-- ── 10 Prototype ── -->
 <section class="slide" id="flow"><div class="inner">
-<h2 class="rise">Five connected screens</h2><div class="divider rise"></div>
-<p class="lead rise">Built in Evolve's visual language so it reads as a real proposal, not a wireframe. Click any screen to open it in the prototype. Turn on Design notes for the reasoning behind each element.</p>
+<h2 class="rise">The prototype in practice</h2><div class="divider rise"></div>
+<p class="lead rise">Built in Evolve's visual language so it reads as a real proposal, not a wireframe. Turn on Design notes in the prototype for the reasoning behind each element.</p>
 <div class="flow rise">
-  <a class="shot" href="prototype/#search"><span class="frame"><img src="assets/screens/1-search.jpg" alt="Search results" loading="lazy"></span><span class="st">1 · Before</span><span class="sd">Search results. Guest arrives with dates and party size. Ridgeline Hideaway is the top pick.</span></a>
-  <a class="shot" href="prototype/#home"><span class="frame"><img src="assets/screens/2-home.jpg" alt="Redesigned home page" loading="lazy"></span><span class="st">2 · Drop off point</span><span class="sd">The redesigned home page: total, price proof, live calendar, group fit, and a path forward.</span></a>
-  <a class="shot" href="prototype/#share"><span class="frame"><img src="assets/screens/3-share.jpg" alt="Group share view" loading="lazy"></span><span class="st">3 · Group share</span><span class="sd">What the group sees: same price, cost per person, votes and questions.</span></a>
-  <a class="shot" href="prototype/#return"><span class="frame"><img src="assets/screens/4-return.jpg" alt="Return email" loading="lazy"></span><span class="st">4 · Return</span><span class="sd">An honest update and a return banner that picks up where they stopped.</span></a>
-  <a class="shot" href="prototype/#checkout"><span class="frame"><img src="assets/screens/5-checkout.jpg" alt="Checkout" loading="lazy"></span><span class="st">5 · Checkout</span><span class="sd">Checkout with the same total. Confidence carries into point C.</span></a>
+  <div class="shot"><span class="frame"><img src="assets/screens/1-search.jpg" alt="Search results" loading="lazy"></span><span class="st">1 · Before</span><span class="sd">Search results. Guest arrives with dates and party size. Ridgeline Hideaway is the top pick.</span></div>
+  <div class="shot"><span class="frame"><img src="assets/screens/2-home.jpg" alt="Redesigned home page" loading="lazy"></span><span class="st">2 · Drop off point</span><span class="sd">The redesigned home page: total, price proof, live calendar, group fit, and a path forward.</span></div>
+  <div class="shot"><span class="frame"><img src="assets/screens/3-share.jpg" alt="Group share view" loading="lazy"></span><span class="st">3 · Group share</span><span class="sd">What the group sees: same price, cost per person, votes and questions.</span></div>
+  <div class="shot"><span class="frame"><img src="assets/screens/4-return.jpg" alt="Return email" loading="lazy"></span><span class="st">4 · Return</span><span class="sd">An honest update and a return banner that picks up where they stopped.</span></div>
+  <div class="shot"><span class="frame"><img src="assets/screens/5-checkout.jpg" alt="Checkout" loading="lazy"></span><span class="st">5 · Checkout</span><span class="sd">Checkout with the same total. Confidence carries into point C.</span></div>
 </div>
+<div class="rise"><a class="btn" href="prototype/">View prototype</a></div>
 <p class="foot rise">Home, prices, reviews, availability and partner comparisons in the prototype are fictional examples.</p>
 </div></section>
 

@@ -112,6 +112,7 @@ main { scroll-snap-type: y proximity; }
 .slide.seen .cards .card:nth-child(4) { transition-delay: .44s; }
 .slide.seen .cards .card:nth-child(5) { transition-delay: .57s; }
 .slide.seen .cards .card:nth-child(6) { transition-delay: .70s; }
+.slide.seen .cards .card:nth-child(7) { transition-delay: .83s; }
 
 /* Funnel rows, slide in from left */
 .funnel .frow {
@@ -355,16 +356,12 @@ tr:last-child td { border-bottom: none; }
    ══════════════════════════════════════════ */
 
 .flow { display: grid; grid-template-columns: repeat(5,1fr); gap: 16px; margin: 10px 0; }
-.shot { display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--ink); }
+.shot { display: flex; flex-direction: column; gap: 12px; color: var(--ink); cursor: default; }
 .shot .frame {
   aspect-ratio: 9/16; border-radius: 16px; overflow: hidden;
   border: 1px solid var(--rule-s); background: var(--warm);
   box-shadow: 0 2px 8px rgba(0,0,0,.04), 0 10px 36px rgba(0,0,0,.07);
   transition: box-shadow .45s var(--ease), transform .45s var(--ease);
-}
-.shot:hover .frame {
-  box-shadow: 0 4px 16px rgba(0,0,0,.07), 0 20px 56px rgba(0,0,0,.12);
-  transform: translateY(-6px);
 }
 .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .shot .st { font: 600 11px var(--mono); letter-spacing: .13em; text-transform: uppercase; color: var(--ink-4); }
@@ -606,4 +603,33 @@ table.glance th.me { padding-left: 28px; }
 }
 @media (max-width: 560px) {
   .bcards { grid-template-columns: 1fr; }
+}
+
+#hypotheses .cards.seven {
+  grid-template-columns: repeat(12, 1fr);
+}
+#hypotheses .cards.seven .card:nth-child(-n+4) { grid-column: span 3; }
+#hypotheses .cards.seven .card:nth-child(n+5) { grid-column: span 4; }
+.au-notes .ok p em { color: var(--accent); }
+
+.wf-search {
+  position: relative;
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin: 14px 14px 0; padding: 12px 14px 12px 14px;
+  background: var(--bg); border: 1px solid var(--rule-s); border-radius: 10px;
+}
+.wf-search .wf-h { margin-right: 4px; }
+.wf-filters { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; padding-right: 28px; }
+.wf-filters span {
+  font: 500 11px var(--sans); color: var(--ink-2);
+  border: 1px solid var(--rule); background: var(--surf);
+  border-radius: 999px; padding: 4px 10px;
+}
+.wf-btns span { display: inline-flex; align-items: center; gap: 6px; position: relative; }
+.wf-btns .pin { position: static; box-shadow: none; margin: 0; }
+
+@media (max-width: 900px) {
+  #hypotheses .cards.seven,
+  #hypotheses .cards.seven .card:nth-child(-n+4),
+  #hypotheses .cards.seven .card:nth-child(n+5) { grid-template-columns: 1fr; grid-column: auto; }
 }
